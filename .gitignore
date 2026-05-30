@@ -1,0 +1,5 @@
+result
+.clojure-mcp
+result-*
+.direnv/
+*.drv
